@@ -1,0 +1,31 @@
+<?php
+    $primeiroNome = "Ana";
+    $segundoNome = "Ana Luiza Moura";
+    $terceiroNome = "José Carlos";
+    $primeiroNumero = 80;
+    $segundoNumero = 90;
+    $terceiroNumero = 65.15;
+    echo nl2br("Desenvolva a atividade a seguir: os dados (valores) logo abaixo são variáveis,  portanto valores dinâmicos\n");
+    echo nl2br("\nPrimeiro Nome = $primeiroNome\n");
+    echo("Segundo Nome = $segundoNome");
+    echo nl2br("\nTerceiro Nome = $terceiroNome\n");
+    echo nl2br("\nPrimeiro Número = $primeiroNumero\n");
+    echo ("Segundo Número = $segundoNumero");
+    echo nl2br("\nTerceiro Número = $terceiroNumero\n");
+    echo nl2br("\nO valor da variável Primeiro Nome é: $primeiroNome\n");
+    echo ("O valor da variável Terceiro Nome é: $terceiroNome");
+    echo nl2br("\n$primeiroNome e $terceiroNome são casados possuem uma filha: $segundoNome\n");
+    echo("$segundoNome é estudante e ganha uma bolsa de: R$".number_format($terceiroNumero, 2 , ',')." por mês equivalente à: R$".number_format($terceiroNumero*12, 2 , ',')." Anual");
+    echo nl2br("\nO nome $segundoNome possui".strlen($segundoNome)." caracteres o último sobrenome é: ".substr($segundoNome, 10)."\n");
+    echo("Incremento uma unidade (Pós Incremento) à variável Primeiro Número : ".$primeiroNumero++);
+    echo nl2br("\nNovo valor da variável Primeiro Número é : $primeiroNumero\n");
+    echo("A raiz quadrada da variável Primeiro Número é : ".sqrt(pow($primeiroNumero,1)));
+    echo nl2br("\nO valor $primeiroNumero == Valor ".--$primeiroNumero." : ");
+    var_dump(++$primeiroNumero == --$primeiroNumero);
+    echo nl2br("\nO valor $primeiroNumero <= Valor ".++$primeiroNumero." : ");
+    var_dump(--$primeiroNumero <= ++$primeiroNumero);
+    echo nl2br("\nO valor $primeiroNumero >= ".--$primeiroNumero." xor ".++$primeiroNumero." != $segundoNumero : ");
+    var_dump($primeiroNumero >= --$primeiroNumero xor ++$primeiroNumero != $segundoNumero);
+    echo nl2br("\nO valor ".--$primeiroNumero ." == $segundoNumero and ".++$primeiroNumero." != $segundoNumero : ");
+    var_dump(--$primeiroNumero == $segundoNumero and ++$primeiroNumero != $segundoNumero);
+?>
